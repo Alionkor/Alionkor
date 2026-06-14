@@ -75,8 +75,6 @@
 
 Открыт к предложениям на позицию **системного аналитика**.
 
-Особенно интересны проекты, связанные с роботизацией, автоматизацией бизнес- и производственных процессов, корпоративными информационными системами и интеграциями.
-
 ## Контакты
 
 * Telegram: [@Alionkor](https://t.me/Alionkor)
@@ -160,8 +158,6 @@ In my work, I collaborate with customers, end users, developers, and QA engineer
 ## Employment status
 
 Open to opportunities as a **System Analyst**.
-
-I am particularly interested in projects related to RPA, business and industrial process automation, enterprise information systems, and system integrations.
 
 ## Contacts
 
