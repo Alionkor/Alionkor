@@ -69,7 +69,6 @@
 
 * Магистр по направлению «Прикладная информатика».
 * Профессиональная переподготовка по программе «Системный аналитик. Расширенный» — Яндекс Практикум.
-* Профессиональная переподготовка по направлению «Переводчик в сфере профессиональной коммуникации».
 
 ## Статус
 
@@ -153,7 +152,6 @@ In my work, I collaborate with customers, end users, developers, and QA engineer
 
 * Master's degree in Applied Informatics.
 * Professional retraining programme in Advanced System Analysis — Yandex Practicum.
-* Professional retraining programme in Professional Communication Translation.
 
 ## Employment status
 
