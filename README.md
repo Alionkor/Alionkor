@@ -77,7 +77,7 @@
 ## Контакты
 
 * Telegram: [@Alionkor](https://t.me/Alionkor)
-* Email: [lemili347@gmail.com](mailto:lemili347@gmail.com)
+* Email: [kuroedov-ee-job@yandex.ru](mailto:kuroedov-ee-job@yandex.ru)
 
 ---
 
