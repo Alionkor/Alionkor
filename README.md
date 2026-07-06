@@ -76,7 +76,7 @@
 
 ## Контакты
 
-* Telegram: [@Alionkor](https://t.me/Alionkor)
+* Telegram: [@EKuroedov2001](https://t.me/EKuroedov2001)
 * Email: [kuroedov-ee-job@yandex.ru](mailto:kuroedov-ee-job@yandex.ru)
 
 ---
@@ -159,5 +159,5 @@ Open to opportunities as a **System Analyst**.
 
 ## Contacts
 
-* Telegram: [@Alionkor](https://t.me/Alionkor)
-* Email: [lemili347@gmail.com](mailto:lemili347@gmail.com)
+* Telegram: [@EKuroedov2001](https://t.me/EKuroedov2001)
+* Email: [kuroedov-ee-job@yandex.ru](mailto:kuroedov-ee-job@yandex.ru)
